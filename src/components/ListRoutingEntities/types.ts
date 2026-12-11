@@ -29,7 +29,6 @@ export interface Cluster {
     version?: string;
   };
   createdAt?: string;
-  isPlayground?: boolean;
   clusterConfig?: {
     routing?: {
       customHeaders?: string[];
